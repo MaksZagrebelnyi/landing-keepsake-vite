@@ -1,90 +1,14 @@
-section(class="container section works" id="works")
-  input(type="radio" name="filter" id="f-all" class="hidden" checked="checked")
-  input(type="radio" name="filter" id="f-branding" class="hidden")
-  input(type="radio" name="filter" id="f-identity" class="hidden")
-  input(type="radio" name="filter" id="f-print" class="hidden")
-  input(type="radio" name="filter" id="f-web" class="hidden")
-  input(type="radio" name="filter" id="f-motion" class="hidden")
-  div(class="works-head")
+include ../../data/categories
+include ../../data/works
+section#works.container.section.works
+  each category, i in categories
+    input.hidden.filter(type="radio" name="filter" id='f-'+category.value value=category.value checked=i===0)
+  .works-head
     h2 Our awesome works
-    div(class="chips")
-      label(for="f-all") All
-      label(for="f-branding") Branding
-      label(for="f-identity") Identity
-      label(for="f-print") Print
-      label(for="f-web") Web
-      label(for="f-motion") Motion
-  div(class="cards")
-    article(class="card" data-category="branding")
-      a(href="#works")
-        img(src="images/w1.webp" alt="" width="600" height="474")
-        span(class="over")
-          i +
-          b Mock-up Tag
-          u
-          em Branding
-    article(class="card" data-category="print")
-      a(href="#works")
-        img(src="images/w2.webp" alt="" width="600" height="474" loading="lazy")
-        span(class="over")
-          i +
-          b Piecepaper
-          u
-          em Print
-    article(class="card" data-category="motion")
-      a(href="#works")
-        img(src="images/w3.webp" alt="" width="600" height="474" loading="lazy")
-        span(class="over")
-          i +
-          b Disc Sleeve
-          u
-          em Motion
-    article(class="card" data-category="identity")
-      a(href="#works")
-        img(src="images/w4.webp" alt="" width="600" height="474" loading="lazy")
-        span(class="over")
-          i +
-          b Vol. 16
-          u
-          em Identity
-    article(class="card" data-category="web")
-      a(href="#works")
-        img(src="images/w5.webp" alt="" width="600" height="474" loading="lazy")
-        span(class="over")
-          i +
-          b Profile UI
-          u
-          em Web
-    article(class="card" data-category="branding")
-      a(href="#works")
-        img(src="images/w6.webp" alt="" width="600" height="474" loading="lazy")
-        span(class="over")
-          i +
-          b Stationery
-          u
-          em Branding
-    article(class="card" data-category="print")
-      a(href="#works")
-        img(src="images/w7.webp" alt="" width="600" height="474" loading="lazy")
-        span(class="over")
-          i +
-          b WallSt.
-          u
-          em Print
-    article(class="card" data-category="identity")
-      a(href="#works")
-        img(src="images/w8.webp" alt="" width="600" height="474" loading="lazy")
-        span(class="over")
-          i +
-          b John Doe
-          u
-          em Identity
-    article(class="card" data-category="branding")
-      a(href="#works")
-        img(src="images/w9.webp" alt="" width="600" height="474" loading="lazy")
-        span(class="over")
-          i +
-          b Seal Fabric
-          u
-          em Branding
-  a(class="btn btn-light load" href="#works") Load more works
+    .chips
+      each category in categories
+        label(for='f-'+category.value)= category.text
+  .cards
+    each work in works
+      +workCard(work)
+  +button('Load more works', '#works', 'light')(class="load")

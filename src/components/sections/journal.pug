@@ -1,32 +1,7 @@
+include ../../data/journal
 section(class="container section" id="journal")
   h2(class="title") From the journal
   p Notes on process, case studies and things that inspire us.
   div(class="posts")
-    article(class="post")
-      img(src="images/w4.webp" alt="" width="150" height="150" loading="lazy")
-      div
-        small Oct 13, 2026 / Identity
-        h3 Sollicitudin tortor inceptos
-        p Maecenas faucibus mollis interdum. Cum sociis natoque penatibus et magnis dis parturient montes.
-        a(href="#journal") Read more ›
-    article(class="post")
-      img(src="images/w3.webp" alt="" width="150" height="150" loading="lazy")
-      div
-        small Oct 23, 2026 / Branding
-        h3 Amet inceptos fringilla fusce
-        p Maecenas faucibus mollis interdum. Cum sociis natoque penatibus et magnis dis parturient montes.
-        a(href="#journal") Read more ›
-    article(class="post")
-      img(src="images/w1.webp" alt="" width="150" height="150" loading="lazy")
-      div
-        small Sep 19, 2026 / Identity
-        h3 Cursus malesuada justo
-        p Maecenas faucibus mollis interdum. Cum sociis natoque penatibus et magnis dis parturient montes.
-        a(href="#journal") Read more ›
-    article(class="post")
-      img(src="images/w5.webp" alt="" width="150" height="150" loading="lazy")
-      div
-        small Sep 27, 2026 / Branding
-        h3 Ornare cursus bibendum purus
-        p Maecenas faucibus mollis interdum. Cum sociis natoque penatibus et magnis dis parturient montes.
-        a(href="#journal") Read more ›
+    each item in journal
+      +postCard(item)

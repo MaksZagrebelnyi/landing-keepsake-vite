@@ -1,13 +1,6 @@
+include ../../data/stats
 section(class="container stats")
-  div
-    b 120+
-    span Projects done
-  div
-    b 8
-    span Years in craft
-  div
-    b 64
-    span Happy clients
-  div
-    b 15
-    span Design awards
+  each item in stats
+    div
+      b= item.value
+      span= item.label
