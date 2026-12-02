@@ -1,0 +1,19 @@
+extends ../layouts/main
+append meta
+  meta(name="description" content="Discover Keepsake's branding, print and web design portfolio.")
+block title
+  title Keepsake — digital & branding agency
+append styles
+  link(href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Open+Sans:wght@300;400;700&family=Oswald:wght@300;400;700&display=swap" rel="stylesheet")
+block content
+  include ../data/links
+  include ../components/header
+  main
+    include ../components/sections/hero
+    include ../components/sections/works
+    include ../components/sections/cta
+    include ../components/sections/services
+    include ../components/sections/stats
+    include ../components/sections/clients
+    include ../components/sections/journal
+  include ../components/footer

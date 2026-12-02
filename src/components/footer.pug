@@ -1,0 +1,38 @@
+footer(class="footer" id="contact")
+  div(class="container footer-top")
+    form(class="newsletter")
+      h3 Newsletter
+      p Fresh case studies and design notes, once a month.
+      label(for="email" class="hidden") Your email address
+      input(type="email" id="email" placeholder="Your email address" required="" aria-describedby="email-error")
+      button(class="btn" type="submit") Subscribe
+      p(class="error" id="email-error") Please enter a valid email address.
+      label(class="agree")
+        input(type="checkbox" required="")
+        |  I agree to the privacy policy
+    div(class="footer-links")
+      div
+        h3 Studio
+        a(href="#about") About us
+        a(href="#works") Our works
+        a(href="#journal") Journal
+        a(href="#") Careers
+        a(href="#contact") Contact
+      div
+        h3 Services
+        a(href="#about") Web design
+        a(href="#about") Motion video
+        a(href="#about") Print design
+        a(href="#about") Illustration
+        a(href="#about") Brand strategy
+  div(class="container footer-bottom")
+    p © 2026 Keepsake. All rights reserved.
+    div(class="social")
+      a(href="#" aria-label="RSS") rss
+      a(href="#" aria-label="Facebook") f
+      a(href="#" aria-label="Twitter") tw
+      a(href="#" aria-label="Dribbble") dr
+      a(href="#" aria-label="Pinterest") p
+a(href="#top" class="to-top" aria-label="Back to top")
+  svg(width="18" height="18" viewbox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true")
+    path(d="M12 20V5M5 12l7-7 7 7")
