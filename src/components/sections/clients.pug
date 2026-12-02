@@ -4,7 +4,7 @@ section.container.section
   p Some of the teams that trusted us with their brands.
   ul.clients
     each client in clients
-      li= client
+      li.clients__item= client
   .review
     figure.review__quote
       span.review__mark “
@@ -16,6 +16,5 @@ section.container.section
           br
           | Marketing Lead, Nordly
     span.review__dots
-      i.on
-      i
-      i
+      each index in [0, 1, 2]
+        i.review__dot(class={ 'review__dot--active': index === 0 })

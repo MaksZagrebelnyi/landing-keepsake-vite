@@ -3,23 +3,23 @@
 .cta {
   padding: 0 var(--side);
   text-align: center;
-}
 
-.cta h2 {
-  margin-bottom: 20px;
-  font-size: 22px;
-  font-weight: 300;
-  letter-spacing: 3px;
-}
-
-@include a.mq(md) {
-  .cta h2 {
-    font-size: 24px;
+  &__title {
+    margin-bottom: 20px;
+    font-size: 22px;
+    font-weight: 300;
+    letter-spacing: 3px;
   }
-}
 
-@include a.mq(lg) {
-  .cta h2 {
-    font-size: 28px;
+  @include a.mq(md) {
+    &__title {
+      font-size: 24px;
+    }
+  }
+
+  @include a.mq(lg) {
+    &__title {
+      font-size: 28px;
+    }
   }
 }

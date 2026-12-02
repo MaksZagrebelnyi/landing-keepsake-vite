@@ -2,6 +2,6 @@ include ../../data/stats
 section.container.stats
   h2.hidden Studio in numbers
   each item in stats
-    div
-      b= item.value
-      span= item.label
+    .stats__item
+      b.stats__value= item.value
+      span.stats__label= item.label

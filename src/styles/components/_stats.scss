@@ -9,43 +9,43 @@
   border-top: 1px solid var(--border);
   border-bottom: 1px solid var(--border);
   text-align: center;
-}
 
-.stats div {
-  flex: 1 1 50%;
-  padding: 12px 0;
-}
-
-.stats b {
-  display: block;
-  font-family: var(--font-title);
-  font-size: 38px;
-  font-weight: 300;
-  color: var(--text-dark);
-}
-
-.stats span {
-  font-family: var(--font-title);
-  font-size: 11px;
-  text-transform: uppercase;
-  letter-spacing: 2px;
-  color: var(--muted);
-}
-
-@include a.mq(md) {
-  .stats div {
-    flex: 1 1 25%;
+  &__item {
+    flex: 1 1 50%;
+    padding: 12px 0;
   }
-}
 
-@include a.mq(md) {
-  .stats b {
-    font-size: 40px;
+  &__value {
+    display: block;
+    font-family: var(--font-title);
+    font-size: 38px;
+    font-weight: 300;
+    color: var(--text-dark);
   }
-}
 
-@include a.mq(lg) {
-  .stats b {
-    font-size: 48px;
+  &__label {
+    font-family: var(--font-title);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--muted);
+  }
+
+  @include a.mq(md) {
+    &__item {
+      flex: 1 1 25%;
+    }
+  }
+
+  @include a.mq(md) {
+    &__value {
+      font-size: 40px;
+    }
+  }
+
+  @include a.mq(lg) {
+    &__value {
+      font-size: 48px;
+    }
   }
 }

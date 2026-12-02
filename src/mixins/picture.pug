@@ -1,6 +1,6 @@
 mixin picture(image, alt, sizes, lazy = true)
   - const prefix = '/src/assets/images/' + image + '-';
-  picture
+  picture(class=attributes.class === 'post__image' ? 'post__preview' : undefined)
     each format in ['avif', 'webp']
       source(
         type='image/' + format,

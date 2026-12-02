@@ -12,20 +12,20 @@
   font-size: 18px;
   font-weight: 700;
   color: var(--muted);
-}
 
-.clients li {
-  flex: 1 1 50%;
-}
-
-@include a.mq(md) {
-  .clients li {
-    flex: 1 1 33%;
+  &__item {
+    flex: 1 1 50%;
   }
-}
 
-@include a.mq(lg) {
-  .clients li {
-    flex: 1 1 16%;
+  @include a.mq(md) {
+    &__item {
+      flex: 1 1 33%;
+    }
+  }
+
+  @include a.mq(lg) {
+    &__item {
+      flex: 1 1 16%;
+    }
   }
 }

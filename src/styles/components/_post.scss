@@ -4,45 +4,43 @@
   flex: 1 1 100%;
   display: flex;
   gap: 16px;
-}
 
-.post picture,
-.post img {
-  flex: none;
-  width: 96px;
-  height: 96px;
-  object-fit: cover;
-}
-
-.post div {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-}
-
-.post small {
-  font-size: 11px;
-  text-transform: uppercase;
-  color: var(--muted);
-}
-
-.post a {
-  font-family: var(--font-title);
-  font-size: 12px;
-  text-transform: uppercase;
-  color: var(--accent);
-}
-
-@include a.mq(md) {
-  .post picture,
-  .post img {
-    width: 150px;
-    height: 150px;
+  &__preview,
+  &__image {
+    flex: none;
+    width: 96px;
+    height: 96px;
+    object-fit: cover;
   }
-}
 
-@include a.mq(lg) {
-  .post {
+  &__body {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  &__date {
+    font-size: 11px;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  &__link {
+    font-family: var(--font-title);
+    font-size: 12px;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+
+  @include a.mq(md) {
+    &__preview,
+    &__image {
+      width: 150px;
+      height: 150px;
+    }
+  }
+
+  @include a.mq(lg) {
     flex: 1 1 45%;
   }
 }

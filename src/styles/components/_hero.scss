@@ -15,8 +15,8 @@
 
   padding: 48px 0;
   background: var(--bg-light);
-}
 
-.hero p {
-  margin: 12px 0 24px;
+  &__intro {
+    margin: 12px 0 24px;
+  }
 }

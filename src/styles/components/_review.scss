@@ -5,13 +5,13 @@
     margin-top: 16px;
   }
 
-  &__dots i {
+  &__dot {
     width: 6px;
     height: 2px;
     background: var(--border);
   }
 
-  &__dots .on {
+  &__dot--active {
     width: 24px;
     background: var(--accent);
   }
