@@ -13,3 +13,31 @@ $breakpoints: (
   md: 768px,
   lg: 1280px,
 );
+$fonts: (
+  title: (
+    'Oswald',
+    sans-serif,
+  ),
+  text: (
+    'Open Sans',
+    sans-serif,
+  ),
+  logo: (
+    'Dancing Script',
+    cursive,
+  ),
+);
+$spacing: (
+  sm: (
+    side: 20px,
+    section: 56px,
+  ),
+  md: (
+    side: 40px,
+    section: 72px,
+  ),
+  lg: (
+    side: 90px,
+    section: 90px,
+  ),
+);

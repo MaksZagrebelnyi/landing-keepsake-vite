@@ -1,11 +1,14 @@
+@use 'sass:map';
 @use '../abstracts' as a;
 
 :root {
-  --font-title: 'Oswald', sans-serif;
-  --font-text: 'Open Sans', sans-serif;
-  --font-logo: 'Dancing Script', cursive;
-  --side: 20px;
-  --section: 56px;
+  @each $name, $stack in a.$fonts {
+    --font-#{$name}: #{$stack};
+  }
+
+  @each $name, $size in map.get(a.$spacing, sm) {
+    --#{$name}: #{$size};
+  }
 
   @each $name, $value in a.$colors {
     --#{$name}: #{$value};
@@ -86,13 +89,6 @@ figcaption {
 }
 
 @include a.mq(md) {
-  :root {
-    --side: 40px;
-    --section: 72px;
-  }
-}
-
-@include a.mq(md) {
   h1 {
     font-size: 32px;
   }
@@ -101,13 +97,6 @@ figcaption {
 @include a.mq(md) {
   blockquote {
     font-size: 19px;
-  }
-}
-
-@include a.mq(lg) {
-  :root {
-    --side: 90px;
-    --section: 90px;
   }
 }
 
@@ -129,4 +118,14 @@ figcaption {
 
 html {
   scroll-padding-top: 70px;
+}
+
+@each $bp in md, lg {
+  @include a.mq($bp) {
+    :root {
+      @each $name, $size in map.get(a.$spacing, $bp) {
+        --#{$name}: #{$size};
+      }
+    }
+  }
 }
