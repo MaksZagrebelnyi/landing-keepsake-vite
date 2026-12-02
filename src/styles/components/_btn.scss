@@ -12,8 +12,20 @@
   text-transform: uppercase;
   letter-spacing: 1px;
   cursor: pointer;
-}
 
-.btn:hover {
-  background: var(--accent-hover);
+  &:hover {
+    background: var(--accent-hover);
+  }
+
+  &--light {
+    background: #fff;
+    color: var(--text-dark);
+    border-color: var(--border);
+
+    &:hover {
+      color: var(--accent);
+      border-color: var(--accent);
+      background: #fff;
+    }
+  }
 }
