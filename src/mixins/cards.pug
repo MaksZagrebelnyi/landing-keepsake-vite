@@ -17,7 +17,7 @@ mixin picture(image, alt, sizes, lazy = true)
       loading=lazy ? 'lazy' : undefined,
       decoding='async'
     )
-mixin button(text, href, variant)
+mixin btn(text, href, variant)
   case variant
     when 'light'
       a.btn.btn--light(href=href)&attributes(attributes)= text
@@ -32,7 +32,7 @@ mixin overlay(work)
     b= work.title
     u
     em= work.category
-mixin workCard(work)
+mixin work-card(work)
   article.card(data-category=work.category)
     a(href='#works')
       +picture(
@@ -49,3 +49,12 @@ mixin postCard(post)
       h3= post.title
       p= post.summary
       a(href='#journal') Read more ›
+
+mixin icon(name)
+  case name
+    when 'heart'
+      include ../includes/heart
+    when 'mail'
+      include ../includes/mail
+    when 'up'
+      include ../includes/up

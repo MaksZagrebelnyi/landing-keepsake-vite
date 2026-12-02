@@ -10,3 +10,38 @@
     display: inline-flex;
   }
 }
+
+.works__less {
+  display: none;
+}
+
+.filter[value='all']:checked ~ .works__expand:checked ~ .cards .card {
+  display: block;
+}
+
+.works__expand:checked ~ .load .works__more {
+  display: none;
+}
+
+.works__expand:checked ~ .load .works__less {
+  display: inline;
+}
+
+.works__expand:focus-visible ~ .load {
+  @include a.focus-ring;
+}
+
+.filter:not([value='all']):checked ~ .load,
+.filter:not([value='all']):checked ~ .works__expand {
+  display: none;
+}
+
+@include a.mq(lg) {
+  .works__expand {
+    display: none;
+  }
+
+  .load {
+    display: none;
+  }
+}

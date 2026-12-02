@@ -14,7 +14,10 @@ section#works.container.section.works
     .chips
       each category in categories
         label(for='f-' + category.value)= category.text
+  input#show-all.hidden.works__expand(type='checkbox')
   .cards
     each work in works
-      +workCard(work)
-  +button('Load more works', '#works', 'light').load
+      +work-card(work)
+  label.btn.btn--light.load(for='show-all')
+    span.works__more Load more works
+    span.works__less Show fewer works

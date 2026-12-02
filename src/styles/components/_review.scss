@@ -1,4 +1,8 @@
 .review {
+  &__quote {
+    margin: 0;
+  }
+
   margin: 0;
   padding: 24px;
   background: var(--bg-light);
