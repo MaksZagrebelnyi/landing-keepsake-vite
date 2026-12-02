@@ -3,22 +3,22 @@ include ../../data/works
 section#works.container.section.works
   //- The radios precede the grid so :checked ~ can reach it.
   each category, i in categories
-    input.hidden.filter(
+    input.hidden.works__filter(
       type='radio',
       name='filter',
       id='f-' + category.value,
       value=category.value,
       checked=i === 0
     )
-  .works-head
-    h2 Our awesome works
-    .chips
+  .works__head
+    h2.title Our awesome works
+    .works__chips
       each category in categories
-        label(for='f-' + category.value)= category.text
+        label.works__chip(for='f-' + category.value)= category.text
   input#show-all.hidden.works__expand(type='checkbox')
-  .cards
+  .works__grid
     each work in works
       +work-card(work)
-  label.btn.btn--light.load(for='show-all')
+  label.btn.btn--light.works__load(for='show-all')
     span.works__more Load more works
     span.works__less Show fewer works

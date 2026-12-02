@@ -1,13 +1,11 @@
-.title,
-.works-head h2 {
+.title {
   display: flex;
   align-items: center;
   gap: 8px;
   margin-bottom: 8px;
 }
 
-.title::after,
-.works-head h2::after {
+.title::after {
   content: '';
   width: 16px;
   height: 2px;
