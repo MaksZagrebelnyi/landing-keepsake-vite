@@ -4,6 +4,8 @@ import path from 'path';
 
 export default ({ command, isPreview }) => ({
   base: command === 'serve' && !isPreview ? '/' : '/landing-keepsake-vite/',
+  build: { assetsInlineLimit: 0 },
+  css: { preprocessorOptions: { scss: { api: 'modern' } } },
   plugins: [
     vituum({
       imports: {

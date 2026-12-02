@@ -1,5 +1,5 @@
 mixin picture(image, alt, sizes, lazy = true)
-  - const prefix = './images/' + image + '-';
+  - const prefix = '/src/assets/images/' + image + '-';
   picture
     each format in ['avif', 'webp']
       source(
