@@ -1,0 +1,45 @@
+@use '../abstracts' as a;
+
+.card:nth-child(n + 6) {
+  display: none;
+}
+
+.card a {
+  position: relative;
+  display: block;
+}
+
+.card img {
+  width: 100%;
+  aspect-ratio: 1 / 0.72;
+  object-fit: cover;
+}
+
+.card a:hover .over,
+.card a:focus-visible .over {
+  opacity: 1;
+}
+
+@include a.mq(md) {
+  .card:nth-child(n + 6) {
+    display: block;
+  }
+}
+
+@include a.mq(md) {
+  .card:nth-child(9) {
+    display: none;
+  }
+}
+
+@include a.mq(md) {
+  .card img {
+    aspect-ratio: 1 / 0.79;
+  }
+}
+
+@include a.mq(lg) {
+  .card:nth-child(9) {
+    display: block;
+  }
+}

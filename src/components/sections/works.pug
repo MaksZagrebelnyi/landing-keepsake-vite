@@ -2,13 +2,19 @@ include ../../data/categories
 include ../../data/works
 section#works.container.section.works
   each category, i in categories
-    input.hidden.filter(type="radio" name="filter" id='f-'+category.value value=category.value checked=i===0)
+    input.hidden.filter(
+      type='radio',
+      name='filter',
+      id='f-' + category.value,
+      value=category.value,
+      checked=i === 0
+    )
   .works-head
     h2 Our awesome works
     .chips
       each category in categories
-        label(for='f-'+category.value)= category.text
+        label(for='f-' + category.value)= category.text
   .cards
     each work in works
       +workCard(work)
-  +button('Load more works', '#works', 'light')(class="load")
+  +button('Load more works', '#works', 'light').load

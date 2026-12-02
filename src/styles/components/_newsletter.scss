@@ -1,0 +1,35 @@
+@use '../abstracts' as a;
+
+.newsletter {
+  order: -1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.newsletter input[type='email'] {
+  padding: 10px 12px;
+  border: 1px solid #4a4a4e;
+  background: #38383b;
+  color: #fff;
+}
+
+.newsletter input[type='email']:focus {
+  outline: none;
+  border-color: var(--teal);
+}
+
+@include a.mq(md) {
+  .newsletter {
+    order: 0;
+    width: 320px;
+  }
+}
+
+.newsletter input:user-invalid {
+  border-color: var(--accent);
+}
+
+.newsletter input:user-invalid ~ .error {
+  display: block;
+}

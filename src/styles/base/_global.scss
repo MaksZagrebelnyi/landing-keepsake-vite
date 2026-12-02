@@ -1,0 +1,132 @@
+@use '../abstracts' as a;
+
+:root {
+  --font-title: 'Oswald', sans-serif;
+  --font-text: 'Open Sans', sans-serif;
+  --font-logo: 'Dancing Script', cursive;
+  --side: 20px;
+  --section: 56px;
+
+  @each $name, $value in a.$colors {
+    --#{$name}: #{$value};
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding-top: 64px;
+  font-family: var(--font-text);
+  font-size: 14px;
+  line-height: 22px;
+  color: var(--text);
+  overflow-x: hidden;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-title);
+  text-transform: uppercase;
+  color: var(--text-dark);
+}
+
+h1 {
+  font-size: a.rem(26);
+  font-weight: 300;
+  letter-spacing: 3px;
+}
+
+h2 {
+  font-size: 18px;
+  font-weight: 400;
+  letter-spacing: 1.5px;
+}
+
+h3 {
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 1px;
+}
+
+blockquote {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.6;
+  color: var(--text-dark);
+}
+
+figcaption {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+@include a.mq(md) {
+  :root {
+    --side: 40px;
+    --section: 72px;
+  }
+}
+
+@include a.mq(md) {
+  h1 {
+    font-size: 32px;
+  }
+}
+
+@include a.mq(md) {
+  blockquote {
+    font-size: 19px;
+  }
+}
+
+@include a.mq(lg) {
+  :root {
+    --side: 90px;
+    --section: 90px;
+  }
+}
+
+@include a.mq(lg) {
+  h1 {
+    font-size: 40px;
+  }
+}
+
+@include a.mq(lg) {
+  blockquote {
+    font-size: 22px;
+  }
+}
+
+:focus-visible {
+  @include a.focus-ring;
+}
+
+html {
+  scroll-padding-top: 70px;
+}

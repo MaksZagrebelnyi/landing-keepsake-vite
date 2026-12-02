@@ -1,9 +1,22 @@
-mixin picture(image, alt, sizes, lazy=true)
-  - const prefix = './images/' + image + '-'
+mixin picture(image, alt, sizes, lazy = true)
+  - const prefix = './images/' + image + '-';
   picture
     each format in ['avif', 'webp']
-      source(type='image/'+format srcset=prefix+'300.'+format+' 300w, '+prefix+'600.'+format+' 600w' sizes=sizes)
-    img(src=prefix+'600.jpg' srcset=prefix+'300.jpg 300w, '+prefix+'600.jpg 600w' sizes=sizes alt=alt width="600" height="474" loading=lazy ? 'lazy' : undefined decoding="async")
+      source(
+        type='image/' + format,
+        srcset=prefix + '300.' + format + ' 300w, ' + prefix + '600.' + format + ' 600w',
+        sizes=sizes
+      )
+    img(
+      src=prefix + '600.jpg',
+      srcset=prefix + '300.jpg 300w, ' + prefix + '600.jpg 600w',
+      sizes=sizes,
+      alt=alt,
+      width='600',
+      height='474',
+      loading=lazy ? 'lazy' : undefined,
+      decoding='async'
+    )
 mixin button(text, href, variant)
   case variant
     when 'light'
@@ -12,14 +25,18 @@ mixin button(text, href, variant)
       a.btn(href=href)&attributes(attributes)= text
 mixin overlay(work)
   span.over
-    i(aria-hidden="true") +
+    i(aria-hidden='true') +
     b= work.title
     u
     em= work.category
 mixin workCard(work)
   article.card(data-category=work.category)
-    a(href="#works")
-      +picture(work.image, work.title, '(min-width: 1280px) 350px, (min-width: 768px) 50vw, 100vw')
+    a(href='#works')
+      +picture(
+        work.image,
+        work.title,
+        '(min-width: 1280px) 350px, (min-width: 768px) 50vw, 100vw',
+      )
       +overlay(work)
 mixin postCard(post)
   article.post
@@ -28,4 +45,4 @@ mixin postCard(post)
       small= post.date
       h3= post.title
       p= post.summary
-      a(href="#journal") Read more ›
+      a(href='#journal') Read more ›

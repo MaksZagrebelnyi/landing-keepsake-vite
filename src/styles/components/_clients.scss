@@ -1,0 +1,31 @@
+@use '../abstracts' as a;
+
+.clients {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px 0;
+  margin: 24px 0;
+  padding: 0;
+  list-style: none;
+  text-align: center;
+  font-family: var(--font-title);
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.clients li {
+  flex: 1 1 50%;
+}
+
+@include a.mq(md) {
+  .clients li {
+    flex: 1 1 33%;
+  }
+}
+
+@include a.mq(lg) {
+  .clients li {
+    flex: 1 1 16%;
+  }
+}

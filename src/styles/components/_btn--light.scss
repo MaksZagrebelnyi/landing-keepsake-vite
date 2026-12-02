@@ -1,0 +1,13 @@
+.btn {
+  &--light {
+    background: #fff;
+    color: var(--text-dark);
+    border-color: var(--border);
+  }
+  &--light:hover {
+    background: #fff;
+    color: var(--accent);
+    border-color: var(--accent);
+  }
+}
+

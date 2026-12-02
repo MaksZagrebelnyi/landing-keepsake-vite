@@ -1,0 +1,17 @@
+@use '../abstracts' as a;
+
+.burger {
+  font-size: a.rem(26);
+  cursor: pointer;
+}
+
+@include a.mq(md) {
+  .burger,
+  .mobile-only {
+    display: none;
+  }
+}
+
+.burger::before {
+  content: '☰';
+}

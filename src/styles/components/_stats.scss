@@ -1,0 +1,51 @@
+@use '../abstracts' as a;
+
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: var(--section);
+  padding-top: 24px;
+  padding-bottom: 24px;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  text-align: center;
+}
+
+.stats div {
+  flex: 1 1 50%;
+  padding: 12px 0;
+}
+
+.stats b {
+  display: block;
+  font-family: var(--font-title);
+  font-size: 38px;
+  font-weight: 300;
+  color: var(--text-dark);
+}
+
+.stats span {
+  font-family: var(--font-title);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--muted);
+}
+
+@include a.mq(md) {
+  .stats div {
+    flex: 1 1 25%;
+  }
+}
+
+@include a.mq(md) {
+  .stats b {
+    font-size: 40px;
+  }
+}
+
+@include a.mq(lg) {
+  .stats b {
+    font-size: 48px;
+  }
+}

@@ -1,0 +1,23 @@
+@use '../abstracts' as a;
+
+.services {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px 16px;
+  margin-top: 28px;
+}
+
+.services article {
+  flex: 1 1 40%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+}
+
+@include a.mq(lg) {
+  .services article {
+    flex: 1 1 20%;
+  }
+}

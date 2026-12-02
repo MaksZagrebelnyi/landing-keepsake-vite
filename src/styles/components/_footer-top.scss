@@ -1,0 +1,14 @@
+@use '../abstracts' as a;
+
+.footer-top {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+@include a.mq(md) {
+  .footer-top {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}

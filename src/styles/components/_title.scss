@@ -1,0 +1,15 @@
+.title,
+.works-head h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.title::after,
+.works-head h2::after {
+  content: '';
+  width: 16px;
+  height: 2px;
+  background: var(--accent);
+}

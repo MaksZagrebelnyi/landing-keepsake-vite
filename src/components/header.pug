@@ -1,18 +1,33 @@
-input.hidden.menu-toggle(type="checkbox" id="menu-toggle" aria-label="Open or close menu")
-header(class="header")
-  div(class="container header-inner")
-    a(class="logo" href="#top")
-      span(class="logo-k") K
+input#menu-toggle.hidden.menu-toggle(
+  type='checkbox',
+  aria-label='Open or close menu'
+)
+header.header
+  .container.header-inner
+    a.logo(href='#top')
+      span.logo-k K
       | eepsake
-    label(for="menu-toggle" class="burger" aria-label="Open or close menu")
-    nav(class="nav" aria-label="Main")
+    label.burger(for='menu-toggle', aria-label='Open or close menu')
+    nav.nav(aria-label='Main')
       each item in links
-        a.nav__link(href=item.href class={'nav__link--active': item.active} aria-current=item.active ? 'page' : undefined)= item.text
-      a(href="#contact" class="btn mobile-only") Contact us
-      p(class="mobile-only contacts")
+        a.nav__link(
+          href=item.href,
+          class={ 'nav__link--active': item.active },
+          aria-current=item.active ? 'page' : undefined
+        )= item.text
+      a.btn.mobile-only(href='#contact') Contact us
+      p.mobile-only.contacts
         | hello@keepsake.studio
         br
         | +44 20 7946 0000
-    a(href="#" class="fav" aria-label="Favourites")
-      svg(width="16" height="16" viewbox="0 0 24 24" fill="#fff" aria-hidden="true")
-        path(d="M12 21s-8-5.3-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.7-8 11-8 11z")
+    a.fav(href='#', aria-label='Favourites')
+      svg(
+        width='16',
+        height='16',
+        viewbox='0 0 24 24',
+        fill='#fff',
+        aria-hidden='true'
+      )
+        path(
+          d='M12 21s-8-5.3-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.7-8 11-8 11z'
+        )

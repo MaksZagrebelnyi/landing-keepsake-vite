@@ -1,7 +1,7 @@
 include ../../data/journal
-section(class="container section" id="journal")
-  h2(class="title") From the journal
+section#journal.container.section
+  h2.title From the journal
   p Notes on process, case studies and things that inspire us.
-  div(class="posts")
+  .posts
     each item in journal
       +postCard(item)

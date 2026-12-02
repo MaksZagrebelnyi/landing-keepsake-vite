@@ -1,0 +1,44 @@
+@use '../abstracts' as a;
+
+.filter[value='branding']:checked
+  ~ .cards
+  .card:not([data-category='branding']) {
+  display: none;
+}
+
+.filter[value='identity']:checked
+  ~ .cards
+  .card:not([data-category='identity']) {
+  display: none;
+}
+
+.filter[value='print']:checked ~ .cards .card:not([data-category='print']) {
+  display: none;
+}
+
+.filter[value='web']:checked ~ .cards .card:not([data-category='web']) {
+  display: none;
+}
+
+.filter[value='motion']:checked ~ .cards .card:not([data-category='motion']) {
+  display: none;
+}
+
+.filter[value='all']:checked ~ .works-head [for='f-all'],
+.filter[value='branding']:checked ~ .works-head [for='f-branding'],
+.filter[value='identity']:checked ~ .works-head [for='f-identity'],
+.filter[value='print']:checked ~ .works-head [for='f-print'],
+.filter[value='web']:checked ~ .works-head [for='f-web'],
+.filter[value='motion']:checked ~ .works-head [for='f-motion'] {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+@each $category in all, branding, identity, print, web, motion {
+  .filter[value='#{$category}']:focus-visible
+    ~ .works-head
+    [for='f-#{$category}'] {
+    @include a.focus-ring;
+  }
+}

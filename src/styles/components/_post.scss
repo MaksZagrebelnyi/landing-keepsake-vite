@@ -1,0 +1,48 @@
+@use '../abstracts' as a;
+
+.post {
+  flex: 1 1 100%;
+  display: flex;
+  gap: 16px;
+}
+
+.post picture,
+.post img {
+  flex: none;
+  width: 96px;
+  height: 96px;
+  object-fit: cover;
+}
+
+.post div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.post small {
+  font-size: 11px;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.post a {
+  font-family: var(--font-title);
+  font-size: 12px;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+@include a.mq(md) {
+  .post picture,
+  .post img {
+    width: 150px;
+    height: 150px;
+  }
+}
+
+@include a.mq(lg) {
+  .post {
+    flex: 1 1 45%;
+  }
+}

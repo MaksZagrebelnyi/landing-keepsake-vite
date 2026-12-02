@@ -1,0 +1,58 @@
+@use '../abstracts' as a;
+
+.nav {
+  display: none;
+  flex-direction: column;
+  position: absolute;
+  top: 64px;
+  left: 0;
+  right: 0;
+  padding: 16px var(--side) 24px;
+  background: #fff;
+}
+
+.nav a {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+  font-family: var(--font-title);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--text-dark);
+}
+
+.nav a:hover,
+.nav__link--active {
+  color: var(--accent);
+}
+
+.nav .btn {
+  margin-top: 12px;
+  border-bottom: 1px solid var(--accent);
+  color: #fff;
+}
+
+@include a.mq(md) {
+  .nav {
+    display: flex;
+    flex-direction: row;
+    gap: 24px;
+    position: static;
+    padding: 0;
+    margin-left: auto;
+    margin-right: 24px;
+  }
+}
+
+@include a.mq(md) {
+  .nav a {
+    padding: 0;
+    border: none;
+  }
+}
+
+@include a.mq(lg) {
+  .nav {
+    gap: 32px;
+  }
+}

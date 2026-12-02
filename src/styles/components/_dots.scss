@@ -1,0 +1,16 @@
+.dots {
+  display: flex;
+  gap: 4px;
+  margin-top: 16px;
+}
+
+.dots i {
+  width: 6px;
+  height: 2px;
+  background: var(--border);
+}
+
+.dots .on {
+  width: 24px;
+  background: var(--accent);
+}
