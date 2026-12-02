@@ -66,9 +66,11 @@
     &:nth-child(n + 6) {
       display: block;
     }
+
     &:nth-child(9) {
       display: none;
     }
+
     &__image {
       aspect-ratio: 1 / 0.79;
     }
