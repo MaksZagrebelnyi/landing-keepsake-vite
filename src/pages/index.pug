@@ -4,6 +4,14 @@ block append meta
     name='description',
     content='Discover Keepsake\'s branding, print and web design portfolio.'
   )
+block prepend styles
+  link(
+    rel='preload',
+    as='font',
+    type='font/woff2',
+    href='/node_modules/@fontsource-variable/oswald/files/oswald-latin-wght-normal.woff2',
+    crossorigin
+  )
 block title
   title Keepsake — digital & branding agency
 block content

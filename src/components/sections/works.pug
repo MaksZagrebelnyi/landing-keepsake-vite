@@ -1,6 +1,7 @@
 include ../../data/categories
 include ../../data/works
 section#works.container.section.works
+  //- The radios precede the grid so :checked ~ can reach it.
   each category, i in categories
     input.hidden.filter(
       type='radio',

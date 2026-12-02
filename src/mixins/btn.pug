@@ -1,0 +1,7 @@
+mixin btn(text, href, variant)
+  a.btn(href=href, class={ 'btn--light': variant === 'light' })&attributes(attributes)
+    unless block
+      | #{ text }
+    else
+      block
+      | #{ text }

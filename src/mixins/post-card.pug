@@ -1,0 +1,8 @@
+mixin post-card(post)
+  article.post
+    +picture(post.image, '', '(min-width: 768px) 150px, 96px')
+    div
+      small= post.date
+      h3= post.title
+      p= post.summary
+      a(href='#journal') Read more ›

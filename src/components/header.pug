@@ -18,7 +18,7 @@ header.header
           class={ 'nav__link--active': item.active },
           aria-current=item.active ? 'page' : undefined
         )= item.text
-      a.btn.mobile-only(href='#contact') Contact us
+      +btn('Contact us', '#contact').mobile-only
       p.mobile-only.contacts
         | hello@keepsake.studio
         br
