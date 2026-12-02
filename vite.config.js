@@ -2,8 +2,8 @@ import vituum from 'vituum';
 import pug from '@vituum/vite-plugin-pug';
 import path from 'path';
 
-export default {
-  base: '/landing-keepsake-vite/',
+export default ({ command, isPreview }) => ({
+  base: command === 'serve' && !isPreview ? '/' : '/landing-keepsake-vite/',
   plugins: [
     vituum({
       imports: {
@@ -21,4 +21,4 @@ export default {
       '@assets': path.resolve(import.meta.dirname, 'src/assets'),
     },
   },
-};
+});
