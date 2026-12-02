@@ -1,6 +1,19 @@
 @use '../abstracts' as a;
 
 .newsletter {
+  &__error {
+    display: none;
+    color: var(--accent);
+    font-size: 12px;
+  }
+
+  &__agree {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+  }
+
   order: -1;
   display: flex;
   flex-direction: column;
@@ -30,6 +43,6 @@
   border-color: var(--accent);
 }
 
-.newsletter input:user-invalid ~ .error {
+.newsletter input:user-invalid ~ .newsletter__error {
   display: block;
 }

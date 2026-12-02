@@ -1,4 +1,18 @@
+@use '../abstracts' as a;
+
 .hero {
+  &__actions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  @include a.mq(md) {
+    &__actions {
+      flex-direction: row;
+    }
+  }
+
   padding: 48px 0;
   background: var(--bg-light);
 }

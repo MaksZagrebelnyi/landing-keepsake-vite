@@ -1,4 +1,11 @@
 .header {
+  &__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100%;
+  }
+
   position: fixed;
   top: 0;
   left: 0;

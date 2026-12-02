@@ -1,4 +1,40 @@
 .review {
+  &__dots {
+    display: flex;
+    gap: 4px;
+    margin-top: 16px;
+  }
+
+  &__dots i {
+    width: 6px;
+    height: 2px;
+    background: var(--border);
+  }
+
+  &__dots .on {
+    width: 24px;
+    background: var(--accent);
+  }
+
+  &__mark {
+    display: block;
+    font-family: var(--font-logo);
+    font-size: 48px;
+    line-height: 1;
+    color: var(--accent);
+  }
+
+  &__avatar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--teal);
+    color: #fff;
+  }
+
   &__quote {
     margin: 0;
   }

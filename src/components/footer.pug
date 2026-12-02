@@ -1,7 +1,7 @@
 include ../data/columns
 include ../data/socials
 footer#contact.footer
-  .container.footer-top
+  .container.footer__top
     form.newsletter
       h3 Newsletter
       p Fresh case studies and design notes, once a month.
@@ -13,18 +13,18 @@ footer#contact.footer
         aria-describedby='email-error'
       )
       button.btn(type='submit') Subscribe
-      p#email-error.error Please enter a valid email address.
-      label.agree
+      p#email-error.newsletter__error Please enter a valid email address.
+      label.newsletter__agree
         input(type='checkbox', required='')
         |
         | I agree to the privacy policy
-    .footer-links
+    .footer__links
       each column in columns
         div
           h3= column.title
           each link in column.links
             a(href=link.href)= link.text
-  .container.footer-bottom
+  .container.footer__bottom
     p © 2026 Keepsake. All rights reserved.
     .social
       each social in socials
