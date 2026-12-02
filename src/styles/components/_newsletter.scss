@@ -18,31 +18,29 @@
   display: flex;
   flex-direction: column;
   gap: 12px;
-}
 
-.newsletter input[type='email'] {
-  padding: 10px 12px;
-  border: 1px solid #4a4a4e;
-  background: #38383b;
-  color: #fff;
-}
+  &__email {
+    padding: 10px 12px;
+    border: 1px solid #4a4a4e;
+    background: #38383b;
+    color: #fff;
+  }
 
-.newsletter input[type='email']:focus {
-  outline: none;
-  border-color: var(--teal);
-}
+  &__email:focus {
+    outline: none;
+    border-color: var(--teal);
+  }
 
-@include a.mq(md) {
-  .newsletter {
+  @include a.mq(md) {
     order: 0;
     width: 320px;
   }
-}
 
-.newsletter input:user-invalid {
-  border-color: var(--accent);
-}
+  &__email:user-invalid {
+    border-color: var(--accent);
+  }
 
-.newsletter input:user-invalid ~ .newsletter__error {
-  display: block;
+  &__email:user-invalid ~ &__error {
+    display: block;
+  }
 }

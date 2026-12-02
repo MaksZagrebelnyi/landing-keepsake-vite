@@ -3,10 +3,11 @@ include ../data/socials
 footer#contact.footer
   .container.footer__top
     form.newsletter
-      h3 Newsletter
+      h3.footer__title Newsletter
       p Fresh case studies and design notes, once a month.
       label.hidden(for='email') Your email address
-      input#email(
+      input#email.newsletter__email(
+        autocomplete='email',
         type='email',
         placeholder='Your email address',
         required='',
@@ -20,14 +21,14 @@ footer#contact.footer
         | I agree to the privacy policy
     .footer__links
       each column in columns
-        div
-          h3= column.title
+        .footer__column
+          h3.footer__title= column.title
           each link in column.links
-            a(href=link.href)= link.text
+            a.footer__link(href=link.href)= link.text
   .container.footer__bottom
     p © 2026 Keepsake. All rights reserved.
     .social
       each social in socials
-        a(href='#contact', aria-label=social.label)= social.text
+        a.social__link(href='#contact', aria-label=social.label)= social.text
 a.to-top(href='#top', aria-label='Back to top')
   +icon('up')

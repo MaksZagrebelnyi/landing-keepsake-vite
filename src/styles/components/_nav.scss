@@ -9,31 +9,29 @@
   right: 0;
   padding: 16px var(--side) 24px;
   background: #fff;
-}
 
-.nav a {
-  padding: 12px 0;
-  border-bottom: 1px solid var(--border);
-  font-family: var(--font-title);
-  font-size: 12px;
-  text-transform: uppercase;
-  letter-spacing: 1px;
-  color: var(--text-dark);
-}
+  &__link {
+    padding: 12px 0;
+    border-bottom: 1px solid var(--border);
+    font-family: var(--font-title);
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--text-dark);
+  }
 
-.nav a:hover,
-.nav__link--active {
-  color: var(--accent);
-}
+  &__link:hover,
+  &__link--active {
+    color: var(--accent);
+  }
 
-.nav .btn {
-  margin-top: 12px;
-  border-bottom: 1px solid var(--accent);
-  color: #fff;
-}
+  &__cta {
+    margin-top: 12px;
+    border-bottom: 1px solid var(--accent);
+    color: #fff;
+  }
 
-@include a.mq(md) {
-  .nav {
+  @include a.mq(md) {
     display: flex;
     flex-direction: row;
     gap: 24px;
@@ -42,17 +40,15 @@
     margin-left: auto;
     margin-right: 24px;
   }
-}
 
-@include a.mq(md) {
-  .nav a {
-    padding: 0;
-    border: none;
+  @include a.mq(md) {
+    &__link {
+      padding: 0;
+      border: none;
+    }
   }
-}
 
-@include a.mq(lg) {
-  .nav {
+  @include a.mq(lg) {
     gap: 32px;
   }
 }
