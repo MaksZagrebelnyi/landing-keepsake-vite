@@ -1,9 +1,9 @@
 mixin work-card(work)
   article.card(data-category=work.category)
-    a(href='#works')
+    a.card__link(href='#works')
       +picture(
         work.image,
         work.title,
         '(min-width: 1280px) 350px, (min-width: 768px) 50vw, 100vw',
-      )
+      ).card__image
       +overlay(work)

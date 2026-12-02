@@ -1,45 +1,82 @@
 @use '../abstracts' as a;
 
-.card:nth-child(n + 6) {
-  display: none;
-}
-
-.card a {
-  position: relative;
-  display: block;
-}
-
-.card img {
-  width: 100%;
-  aspect-ratio: 1 / 0.72;
-  object-fit: cover;
-}
-
-.card a:hover .over,
-.card a:focus-visible .over {
-  opacity: 1;
-}
-
-@include a.mq(md) {
-  .card:nth-child(n + 6) {
-    display: block;
-  }
-}
-
-@include a.mq(md) {
-  .card:nth-child(9) {
+.card {
+  &:nth-child(n + 6) {
     display: none;
   }
-}
 
-@include a.mq(md) {
-  .card img {
-    aspect-ratio: 1 / 0.79;
-  }
-}
-
-@include a.mq(lg) {
-  .card:nth-child(9) {
+  &__link {
+    position: relative;
     display: block;
+
+    &:is(:hover, :focus-visible) {
+      --overlay: 1;
+    }
+  }
+
+  &__image {
+    width: 100%;
+    aspect-ratio: 1 / 0.72;
+    object-fit: cover;
+  }
+
+  &__overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    background: rgb(30 32 36 / 82%);
+    color: #fff;
+    opacity: var(--overlay, 0);
+  }
+
+  &__plus {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: var(--teal);
+    font-size: 24px;
+    font-style: normal;
+  }
+
+  &__title {
+    font-family: var(--font-title);
+    font-weight: 400;
+    text-transform: uppercase;
+  }
+
+  &__rule {
+    width: 28px;
+    height: 2px;
+    background: var(--accent);
+  }
+
+  &__category {
+    font-style: normal;
+    color: var(--teal);
+  }
+
+  @include a.mq(md) {
+    &:nth-child(n + 6) {
+      display: block;
+    }
+    &:nth-child(9) {
+      display: none;
+    }
+    &__image {
+      aspect-ratio: 1 / 0.79;
+    }
+  }
+
+  @include a.mq(lg) {
+    &:nth-child(9) {
+      display: block;
+    }
   }
 }

@@ -1,6 +1,6 @@
 mixin overlay(work)
-  span.over
-    i(aria-hidden='true') +
-    b= work.title
-    u
-    em= work.category
+  span.card__overlay
+    span.card__plus(aria-hidden='true') +
+    b.card__title= work.title
+    span.card__rule
+    span.card__category= work.category
