@@ -1,13 +1,10 @@
+include ../../data/clients
 section.container.section
   h2.title Clients & kind words
   p Some of the teams that trusted us with their brands.
   ul.clients
-    li NORDLY
-    li Halcyon
-    li ARCO
-    li pinewood
-    li VELA
-    li ostra
+    each client in clients
+      li= client
   figure.review
     span.quote-mark “
     blockquote Keepsake turned a vague brief into a brand we are proud of. The team was fast, honest about trade-offs and obsessed with the details.

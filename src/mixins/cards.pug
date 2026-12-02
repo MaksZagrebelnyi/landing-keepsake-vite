@@ -22,7 +22,10 @@ mixin button(text, href, variant)
     when 'light'
       a.btn.btn--light(href=href)&attributes(attributes)= text
     default
-      a.btn(href=href)&attributes(attributes)= text
+      a.btn(href=href)&attributes(attributes)
+        if block
+          block
+        | #{ text }
 mixin overlay(work)
   span.over
     i(aria-hidden='true') +
